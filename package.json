@@ -1,0 +1,42 @@
+{
+  "name": "@eightx/shopify-mcp",
+  "version": "1.0.0",
+  "description": "Read-only multi-store Shopify MCP server. Pull products, orders, customers, inventory, collections, and blogs. Built by 8x.",
+  "type": "module",
+  "license": "MIT",
+  "author": "8x — eightx.co",
+  "homepage": "https://github.com/matteightx/eightx-shopify-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/matteightx/eightx-shopify-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "shopify",
+    "ecommerce",
+    "ai-cfo",
+    "claude"
+  ],
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "express": "^5.2.1",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
