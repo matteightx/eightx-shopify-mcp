@@ -1,0 +1,1 @@
+# eightx-shopify-mcp
